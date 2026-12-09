@@ -82,8 +82,9 @@ All under `/api/v1/m/tailscale`, logged-in users only; changes are for admins of
 - `server.mjs` registers the routes; `lib.mjs` holds the parts that need
   neither Ledger nor tailscaled (address detection, Serve config, probes), tested
   by `npm test` (`node --test`, no dependencies).
-- `sh .claude/skills/ledger-module/scripts/check.sh` runs Ledger's module checker
-  (see `.claude/skills/ledger-module/SKILL.md`).
+- `sh scripts/check.sh` runs Ledger's module checker
+  (see `.claude/skills/tailscale-notes/SKILL.md` and the general
+  `claudeskills:ledger-module` skill).
 - No build step and no npm dependencies at runtime; `package.json` is only for tests.
 
 ## Releasing
